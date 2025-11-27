@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f5;
+    padding: 25px;
+}
+
+h1 {
+    color: #333;
+}
+
+#runBtn {
+    padding: 10px 22px;
+    background: #2b7bff;
+    border: none;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+#runBtn:hover {
+    background: #0056c7;
+}
+
+#output {
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    white-space: pre-wrap;
+    font-size: 17px;
+}
